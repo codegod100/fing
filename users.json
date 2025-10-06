@@ -1,0 +1,26 @@
+[
+  {
+    "username": "jdoe",
+    "full_name": "John Doe",
+    "office": "123 Main St",
+    "office_phone": "555-1234",
+    "home_phone": "555-5678",
+    "plan": "Working on the Finger protocol implementation."
+  },
+  {
+    "username": "asmith",
+    "full_name": "Alice Smith",
+    "office": "456 Oak Ave",
+    "office_phone": "555-8765",
+    "home_phone": "555-4321",
+    "plan": "On vacation until next week."
+  },
+  {
+    "username": "bjones",
+    "full_name": "Bob Jones",
+    "office": "789 Pine Ln",
+    "office_phone": "555-1122",
+    "home_phone": "555-3344",
+    "plan": ""
+  }
+]
